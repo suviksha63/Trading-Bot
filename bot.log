@@ -1,0 +1,2 @@
+2026-04-16 10:54:23,902 - INFO - Order Success: {'orderId': 47972, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'price': 'MARKET'}
+2026-04-16 10:57:23,097 - INFO - Order Success: {'orderId': 15573, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'price': 'MARKET'}
